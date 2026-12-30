@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}BriefReady | Clear projects start here{% endblock %}
+{% block content %}
+<section class="hero hero-redesign rounded-4 mb-5">
+  <div class="hero-orb hero-orb-one"></div><div class="hero-orb hero-orb-two"></div><div class="hero-grid"></div>
+  <div class="row align-items-center g-4 position-relative">
+    <div class="col-lg-6 hero-copy">
+      <div class="eyebrow hero-eyebrow"><span class="eyebrow-pulse"></span> SMART REQUIREMENT ANALYSIS · FREELANCER MARKETPLACE</div>
+      <h1 class="display-4 fw-bold mt-3">Turn unclear requests into <span class="gradient-text">clear projects.</span></h1>
+      <p class="lead mt-3">BriefReady helps clients explain what they need, helps developers understand the scope, and keeps everyone aligned from first request to final delivery.</p>
+      <div class="alert alert-info mt-3 mb-0 py-2"><strong>Demo access:</strong> You can create an account with any email address for this prototype. Use the same email and password when you log in.</div><div class="hero-actions mt-4"><a class="btn btn-primary btn-lg" href="{{ url_for('register') }}">Get started <span class="ms-1">→</span></a><a class="btn btn-outline-light btn-lg ms-2" href="{{ url_for('login') }}">Sign in</a></div>
+      <div class="hero-trust mt-4"><span class="trust-avatars"><i>C</i><i>D</i><i>✦</i></span><span>Better briefs. Better teamwork. Better outcomes.</span></div>
+    </div>
+    <div class="col-lg-6">
+      <div class="collab-scene" aria-label="Illustration of a client and developer collaborating on a project">
+        <div class="scene-glow"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="floating-code code-one">&lt;/&gt;</div><div class="floating-code code-two">{ }</div><div class="floating-code code-three">✦</div>
+        <div class="person-card client-card"><div class="person-icon client-icon"><svg viewBox="0 0 64 64" role="img" aria-label="Client icon"><circle cx="32" cy="21" r="12" fill="currentColor"/><path d="M10 57c1-13 9-20 22-20s21 7 22 20" fill="currentColor"/></svg></div><div><strong>Client</strong><small>Shares the vision</small></div><span class="person-dot"></span></div>
+        <div class="connection-line"><span class="connection-node"></span><span class="connection-node"></span></div>
+        <div class="brief-card"><div class="brief-card-top"><span class="brief-icon">✦</span><span>Project brief</span><span class="brief-live">IN SYNC</span></div><div class="brief-line line-long"></div><div class="brief-line line-mid"></div><div class="brief-tags"><span>Scope</span><span>Timeline</span><span>Goals</span></div><div class="brief-check"><b>✓</b> Clear expectations, from day one</div></div>
+        <div class="person-card developer-card-visual"><div class="person-icon developer-icon"><svg viewBox="0 0 64 64" role="img" aria-label="Developer icon"><path d="M18 23a14 14 0 0 1 28 0v5H18z" fill="currentColor"/><circle cx="32" cy="29" r="12" fill="currentColor"/><path d="M9 59c2-13 10-20 23-20s21 7 23 20" fill="currentColor"/></svg></div><div><strong>Developer</strong><small>Builds with confidence</small></div><span class="person-dot"></span></div>
+        <div class="scene-caption"><span class="caption-spark">✦</span> One shared understanding</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="tech-section mb-5"><div class="text-center"><div class="eyebrow">BUILT FOR THE DIGITAL WORLD</div><h2 class="h4 fw-bold mt-2 mb-1">Ideas meet the right technology</h2><p class="muted mb-4">A place for clients and developers across the tech stack.</p></div>
+  <div class="tech-logos" aria-label="Examples of popular development technologies">
+    <div class="tech-logo python-logo"><span class="tech-mark">Py</span><span>Python</span></div><div class="tech-logo js-logo"><span class="tech-mark">JS</span><span>JavaScript</span></div><div class="tech-logo react-logo"><span class="tech-mark">⚛</span><span>React</span></div><div class="tech-logo html-logo"><span class="tech-mark">5</span><span>HTML5</span></div><div class="tech-logo css-logo"><span class="tech-mark">3</span><span>CSS3</span></div><div class="tech-logo node-logo"><span class="tech-mark">N</span><span>Node.js</span></div>
+  </div>
+</section>
+<div class="text-center mb-4 reveal-on-scroll"><div class="eyebrow">HOW IT WORKS</div><h2 class="fw-bold">From first message to finished work</h2></div>
+<div class="row g-3 mb-5 how-it-works">{% for n,t,d in [('01','Describe','Paste the request in the language you are comfortable with.'),('02','Clarify','BriefReady separates confirmed, unclear and missing information.'),('03','Match','Compare developer proposals, skills, cost and timeline.'),('04','Deliver','Track milestones and final delivery.') ] %}
+<div class="col-md-3 reveal-on-scroll"><div class="feature-card h-100"><div class="step">{{ n }}</div><h5>{{ t }}</h5><p class="muted mb-0">{{ d }}</p></div></div>{% endfor %}</div>
+{% endblock %}
